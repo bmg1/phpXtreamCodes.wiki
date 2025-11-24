@@ -1,0 +1,2 @@
+# IpTV players list with XStreamCodes
+# main setup config
